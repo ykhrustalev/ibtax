@@ -1,8 +1,10 @@
+
+
 # ibtax
 
 
 ## Setup
-1. Get pipenv
+1. Get pdm
     ```shell
     pip3 install pipx
     pipx install pdm 
@@ -28,4 +30,3 @@
     pdm run ibtax --year-report inputs/report.csv
     ```
    Note, it will use the latest year available in the report(s)
-
